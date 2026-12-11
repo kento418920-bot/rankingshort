@@ -62,16 +62,11 @@ npm run lint
 
 何も表示されずに終われば OK。
 
-### OneDrive の中に置く人へ
+### 置き場所について
 
-`node_modules`（数百MB・ファイル数が多い）が OneDrive に同期されて重くなる。
-OneDrive の外にフォルダを作り、ジャンクション（フォルダの別名）でつなぐと同期されない。`npm install` の前に一度だけ実行する。
-
-```powershell
-New-Item -ItemType Directory -Force "$env:LOCALAPPDATA\rankingshort\node_modules"; cmd /c mklink /J node_modules "%LOCALAPPDATA%\rankingshort\node_modules"
-```
-
-OneDrive の外（例: `C:\work\rankingshort`）に置くなら、この手順は要らない。
+OneDrive・Dropbox・iCloud などの同期フォルダの外（例: `C:\work\rankingshort`、`~/work/rankingshort`）に置くこと。
+同期フォルダの中に置くと、`node_modules`（数百MB・数万ファイル）や動画が同期されて重くなる。
+（`node_modules` をジャンクションで外に逃がす方法は、`npm install` のときに普通のフォルダへ置き換えられてしまい、効かない）
 
 ## フォルダ
 
