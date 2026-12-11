@@ -1,0 +1,56 @@
+{
+  "$schema": "../schema/plan.schema.json",
+  "title": { "line1": "史上最高の", "line2": "【爆笑】赤ちゃん面接 5選" },
+  "items": [
+    {
+      "rank": 5, "file": "sample_01.mp4", "start": 1.0, "end": 7.0, "score": 5,
+      "reason": "見た目の確認用（手書き）", "heading": "化粧",
+      "crop": { "focusX": 0.5, "focusY": 0.45 },
+      "subtitles": [
+        { "start": 1.2, "end": 3.6, "text": "お化粧してきたの？" },
+        { "start": 3.8, "end": 6.8, "text": "ママのを借りたの 笑" }
+      ]
+    },
+    {
+      "rank": 4, "file": "sample_02.mp4", "start": 2.0, "end": 8.0, "score": 6,
+      "reason": "見た目の確認用（手書き）", "heading": "1分",
+      "crop": { "focusX": 0.55, "focusY": 0.45 },
+      "subtitles": [
+        { "start": 2.2, "end": 5.0, "text": "それって本当に1分なの？" },
+        { "start": 5.2, "end": 7.8, "text": "うん、1分だよ" }
+      ]
+    },
+    {
+      "rank": 3, "file": "sample_03.mp4", "start": 0.5, "end": 6.5, "score": 7,
+      "reason": "見た目の確認用（手書き）", "heading": "静かに",
+      "crop": { "focusX": 0.4, "focusY": 0.45 },
+      "subtitles": [
+        { "start": 0.7, "end": 3.5, "text": "ちょっと静かにして！" },
+        { "start": 3.7, "end": 6.3, "text": "はい…ごめんなさい" }
+      ]
+    },
+    {
+      "rank": 2, "file": "sample_04.mp4", "start": 3.0, "end": 9.0, "score": 8,
+      "reason": "見た目の確認用（手書き）", "heading": "彼氏",
+      "crop": { "focusX": 0.5, "focusY": 0.5, "zoom": 1.1 },
+      "subtitles": [
+        { "start": 3.2, "end": 6.0, "text": "彼氏はいるの？" },
+        { "start": 6.2, "end": 8.8, "text": "3人いるよ 笑" }
+      ]
+    },
+    {
+      "rank": 1, "file": "sample_05.mp4", "start": 2.0, "end": 9.0, "score": 9,
+      "reason": "見た目の確認用（手書き）", "heading": "面接官",
+      "crop": { "focusX": 0.22, "focusY": 0.6 },
+      "subtitles": [
+        { "start": 2.2, "end": 5.0, "text": "パパは怖くないの？笑" },
+        { "start": 5.2, "end": 8.8, "text": "ぜんぜん怖くない！" }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "史上最高の【爆笑】赤ちゃん面接 5選 #shorts",
+    "description": "見た目の確認用の見本です。",
+    "hashtags": ["#shorts", "#ランキング"]
+  }
+}

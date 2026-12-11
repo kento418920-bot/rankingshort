@@ -1,0 +1,19 @@
+node_modules/
+input/*
+!input/.gitkeep
+work/
+output/
+public/input/
+public/bgm/*
+!public/bgm/.gitkeep
+.remotion/
+
+# 共有しないもの
+# お手本の画像（他人の動画のスクリーンショット）。手元にだけ置く
+docs/reference/*.png
+# 使っていない太さのフォント（使うのは Black と Bold だけ）
+assets/fonts/*
+!assets/fonts/NotoSansJP-Bold.otf
+!assets/fonts/OFL.txt
+# Remotion 公式の Agent Skills は各自で入れる（README の手順）
+.claude/skills/remotion-best-practices/

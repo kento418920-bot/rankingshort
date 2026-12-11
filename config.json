@@ -1,0 +1,19 @@
+{
+  "topHeading": "normal",
+  "titleLine2Color": "yellow",
+  "sfx": {
+    "enabled": false,
+    "file": "sfx/switch.wav",
+    "volume": 0.6
+  },
+  "bgm": {
+    "enabled": false,
+    "file": "bgm/bgm.mp3",
+    "volume": 0.1
+  },
+  "originalVolume": 1,
+  "whisper": {
+    "model": "large-v3-turbo",
+    "language": null
+  }
+}

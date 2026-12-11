@@ -1,0 +1,36 @@
+{
+  "name": "rankingshort",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "5本の短い動画から縦型ランキングショートを作る",
+  "scripts": {
+    "fetch": "node scripts/py.mjs scripts/fetch.py",
+    "prepare": "node scripts/py.mjs scripts/prepare.py",
+    "validate": "node scripts/validate-plan.mjs",
+    "render": "node scripts/render.mjs",
+    "stills": "node scripts/render.mjs --stills-only",
+    "studio": "node scripts/render.mjs --studio",
+    "lint": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/bundler": "4.0.548",
+    "@remotion/cli": "4.0.548",
+    "@remotion/fonts": "4.0.548",
+    "@remotion/layout-utils": "4.0.548",
+    "@remotion/media": "4.0.548",
+    "@remotion/renderer": "4.0.548",
+    "ajv": "^8.17.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.548",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.3",
+    "typescript": "5.9.3"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

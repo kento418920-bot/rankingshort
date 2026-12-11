@@ -1,0 +1,76 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "plan.schema.json",
+  "title": "ランキングショートの台本（work/plan.json）",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["title", "items"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "title": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["line1", "line2"],
+      "properties": {
+        "line1": { "type": "string", "minLength": 1, "maxLength": 12, "description": "1行目（白）。修飾語。例：史上最高の" },
+        "line2": { "type": "string", "minLength": 1, "maxLength": 18, "description": "2行目（色付き）。【感情】テーマ 5選" }
+      }
+    },
+    "items": {
+      "type": "array",
+      "minItems": 5,
+      "maxItems": 5,
+      "description": "順位ごとの区間。並び順は自由（再生は5位→1位）",
+      "items": { "$ref": "#/$defs/item" }
+    },
+    "youtube": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["title", "description"],
+      "properties": {
+        "title": { "type": "string", "minLength": 1, "maxLength": 100 },
+        "description": { "type": "string" },
+        "hashtags": { "type": "array", "items": { "type": "string", "pattern": "^#\\S+$" } }
+      }
+    }
+  },
+  "$defs": {
+    "item": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["rank", "file", "start", "end", "score", "heading", "crop", "subtitles"],
+      "properties": {
+        "rank": { "type": "integer", "minimum": 1, "maximum": 5 },
+        "file": { "type": "string", "pattern": "^[^/\\\\]+\\.(mp4|MP4|mov|MOV|m4v|webm)$", "description": "input/ の中のファイル名" },
+        "start": { "type": "number", "minimum": 0, "description": "見せ場の開始（元動画の秒）" },
+        "end": { "type": "number", "exclusiveMinimum": 0, "description": "見せ場の終了（元動画の秒）" },
+        "score": { "type": "integer", "minimum": 1, "maximum": 10 },
+        "reason": { "type": "string" },
+        "heading": { "type": "string", "minLength": 2, "maxLength": 7, "description": "順位の右に出す見出し（2〜7文字）" },
+        "crop": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["focusX", "focusY"],
+          "properties": {
+            "focusX": { "type": "number", "minimum": 0, "maximum": 1, "description": "見せたいものの横位置（0=左端, 1=右端）" },
+            "focusY": { "type": "number", "minimum": 0, "maximum": 1, "description": "見せたいものの縦位置（0=上端, 1=下端）" },
+            "zoom": { "type": "number", "minimum": 1, "maximum": 3, "default": 1, "description": "埋めたあとさらに拡大する倍率" }
+          }
+        },
+        "subtitles": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["start", "end", "text"],
+            "properties": {
+              "start": { "type": "number", "minimum": 0, "description": "元動画の秒" },
+              "end": { "type": "number", "exclusiveMinimum": 0, "description": "元動画の秒" },
+              "text": { "type": "string", "minLength": 1, "maxLength": 14, "description": "1行14文字以内" }
+            }
+          }
+        }
+      }
+    }
+  }
+}

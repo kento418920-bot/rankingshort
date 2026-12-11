@@ -1,0 +1,6 @@
+# npm run fetch / npm run prepare で使う Python のパッケージ
+# 入れ方: pip install -r requirements.txt
+faster-whisper>=1.1
+opencv-python>=4.8
+pillow>=10
+yt-dlp
